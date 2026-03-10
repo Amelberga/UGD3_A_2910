@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sign In</title>
+        <link rel="stylesheet" href="stylesheet.css">
+    </head>
+
+    <body>
+        <div class="box">
+            <h2>Form Sign In</h2>
+            <hr>
+            <div class="input-group">
+                <p><b>Username</b></p>
+                <input type="text" id="username" placeholder="Masukkan Username">
+            </div>
+            <div class="input-group">
+                <p><b>Password</b></p>
+                <input type="text" id="password" placeholder="Masukkan Password">
+            </div>
+            <p id="error-msg"></p>
+            <hr>
+            <div class="button-signin">
+                <button id="btn-signin">Sign In</button>
+            </div>
+        </div>
+
+        <script>
+            document.body.style.backgroundImage = "url('backgrounddua.jpg')";
+            document.body.style.backgroundSize = "cover";
+            document.body.style.backgroundPosition = "center";
+            document.body.style.backgroundRepeat = "no-repeat";
+            document.body.style.height = "100vh";
+
+            const usernameInput = document.getElementById('username');
+            const passwordInput = document.getElementById('password');
+            const signInButton = document.getElementById('btn-signin');
+            const errorMsg = document.getElementById('error-msg');
+
+            signInButton.addEventListener('click', function() {
+                const username = usernameInput.value;
+                const password = passwordInput.value;
+
+                if (username.trim() === "" || password.trim() === "") {
+                    errorMsg.innerText = "Username atau Password tidak boleh kosong!";
+                    errorMsg.style.color = "red";
+                } else {
+                    errorMsg.innerText = "";
+                    window.location.href = "https://www.instagram.com/si_uajy"; 
+                }
+            });
+        </script>
+    </body>
+</html>
